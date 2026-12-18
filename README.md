@@ -16,7 +16,7 @@
 
 ## `> WHO_AM_I`
 
-I'm **Omika Dulwan**, a Software Engineering undergraduate interested in building practical software and understanding how systems work behind the scenes.
+I'm **Omika Dulwan**, a Computer Science undergraduate interested in building practical software and understanding how systems work behind the scenes.
 
 - 🎓 Software Engineering Undergraduate
 - 💻 Interested in backend and full-stack development
