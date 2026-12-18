@@ -117,9 +117,6 @@ A university coursework project featuring student enrolment, module capacity man
 
 ## `> CONTRIBUTION_ACTIVITY`
 
-
-## `> CONTRIBUTION_ACTIVITY`
-
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=OMiKA04&bg_color=080808&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true"/>
 </p>
