@@ -21,15 +21,15 @@
 
 ### About
 
-I'm a Software Engineering undergraduate passionate about software development, backend engineering and building practical applications.
+I'm a Computer science undergraduate passionate about software development, backend engineering and building practical applications.
 
 I enjoy understanding how systems work behind the scenes, designing APIs and continuously improving my engineering skills.
 
-- 🎓 Software Engineering undergraduate
-- ☕ Developing with Java and Spring Boot
-- 🌱 Expanding into JavaScript and TypeScript
-- ☁️ Exploring cloud technologies and IoT
-- 🎯 Working towards becoming a versatile software engineer
+- Computer Science undergraduate
+- Developing with Java and Spring Boot
+- Expanding into JavaScript and TypeScript
+- Exploring cloud technologies and IoT
+- Working towards becoming a versatile software engineer
 
 ---
 
@@ -80,7 +80,7 @@ An IoT aquarium monitoring system integrating sensor telemetry, MQTT communicati
 
 `TypeScript` `Bun` `MQTT` `Supabase`
 
-Repository link to be added.
+[View Repository →](https://github.com/SenulMapa/Nautix)
 
 </td>
 </tr>
