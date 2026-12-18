@@ -76,7 +76,7 @@ A university project integrating sensor telemetry, MQTT and cloud database stora
 - Bun / TypeScript
 - Supabase
 
-<a href="https://github.com/https://github.com/SenulMapa/Nautix">
+<a href="https://github.com/SenulMapa/Nautix">
 <img src="https://img.shields.io/badge/EXPLORE-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
