@@ -1,61 +1,67 @@
-<div align="center">
+# 👋 Hey, I'm Omika Dulwan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20OMiKA04&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+### Software Engineering Undergraduate | Aspiring Software Engineer
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Developer+%26+Builder;Open+source+enthusiast;Always+learning+something+new" />
-</a>
+I enjoy building software, exploring backend engineering, and turning ideas into practical applications.
 
-![Profile views](https://komarev.com/ghpvc/?username=OMiKA04&style=for-the-badge&color=blueviolet)
-![Followers](https://img.shields.io/github/followers/OMiKA04?style=for-the-badge&logo=github)
-
-</div>
+Currently strengthening my skills in Java, Spring Boot, JavaScript, TypeScript and cloud technologies.
 
 ---
 
-### 👋 About me
+### 🚀 What I'm Working On
 
-- 🔭 Currently working on **YOUR PROJECT**
-- 🌱 Learning **WHAT YOU'RE LEARNING**
-- 💬 Ask me about **YOUR SPECIALTY**
-- ⚡ Fun fact: **SOMETHING MEMORABLE**
+- 🎓 **Course Enrolment Management** — Building a Spring Boot enterprise application with semester credit-limit rules.
+- 🐠 **Nautix** — Developing backend and cloud integration for an IoT aquarium monitoring system.
+- 💰 **SpendFolio** — Building an expense tracking application using Java, Spring Boot and MySQL.
 
-### 🛠️ Tech stack
+### 💻 Tech Stack
 
-<div align="center">
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Backend & Database**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Tools & Technologies**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white)
 
-</div>
+### 📌 Featured Projects
 
-### 📊 GitHub stats
+| Project | Description |
+|---|---|
+| [SpendFolio](https://github.com/OMiKA04/SpendFolio) | Expense tracking application using Spring Boot and MySQL. |
+| [Nautix](https://github.com/SenulMapa/Nautix) | University IoT aquarium monitoring project. |
+| [Course Enrolment](https://github.com/OMiKA04/Course-Enrolment-Management) | Enterprise application built with Spring Boot. |
 
-<div align="center">
+### 📈 GitHub Activity
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=OMiKA04&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMiKA04&layout=compact&theme=tokyonight&hide_border=true" />
+![GitHub Streak](https://streak-stats.demolab.com?user=OMiKA04&theme=tokyonight&hide_border=true)
 
-<img src="https://streak-stats.demolab.com/?user=OMiKA04&theme=tokyonight&hide_border=true" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OMiKA04&show_icons=true&theme=tokyonight&hide_border=true)
 
-</div>
+---
 
-### 🏆 Contribution graph
+### 🌱 Currently Learning
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OMiKA04&theme=tokyo-night&hide_border=true" width="100%" />
+- Advanced Java & Spring Boot
+- JavaScript and TypeScript
+- REST API development
+- Full-stack web development
+- Cloud and IoT integration
 
-### 🤝 Let's connect
+### 🤝 Let's Connect
 
-<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OMiKA04)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" />
-
-</div>
+**Always learning. Always building.** 🚀
