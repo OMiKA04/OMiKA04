@@ -1,104 +1,99 @@
-
-<!-- CYBERPUNK ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:090979,70:7B2FF7,100:00E5FF&height=200&section=header&text=OMIKA%20DULWAN&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20%7C%20CLOUD&descAlignY=60&descSize=14"/>
-
-<!-- TYPING ANIMATION -->
+<!-- Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=Software+Engineering+Undergraduate;Java+%7C+Spring+Boot+Developer;Exploring+JavaScript+%26+TypeScript;Backend+%26+Cloud+Enthusiast;Building+Real-World+Projects" alt="Typing animation"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=3" width="100%"/>
+</p>
+
+<h1 align="center">Omika Dulwan</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Java+%26+Spring+Boot+Developer;Exploring+Full-Stack+Development;Building+Things+That+Matter" alt="Introduction"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00E5FF?style=for-the-badge&labelColor=080808"/>
-  <img src="https://img.shields.io/badge/FOCUS-BACKEND%20ENGINEERING-9D4EDD?style=for-the-badge&labelColor=080808"/>
-</p>
-
----
-
-## `> WHO_AM_I`
-
-I'm **Omika Dulwan**, a Computer Science undergraduate interested in building practical software and understanding how systems work behind the scenes.
-
-- 🎓 Software Engineering Undergraduate
-- 💻 Interested in backend and full-stack development
-- ☕ Working with Java and Spring Boot
-- ⚡ Learning JavaScript and TypeScript
-- ☁️ Exploring cloud integration, databases and IoT
-- 🎯 Goal: Become a versatile software engineer
-
----
-
-## `> TECH_STACK`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,mysql,postgres,git,github,idea,vscode&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/>
+  <a href="https://github.com/OMiKA04">
+    <img src="https://img.shields.io/badge/GitHub-OMiKA04-161B22?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20Development-161B22?style=flat-square&logo=serverless&logoColor=58A6FF"/>
+  <img src="https://img.shields.io/badge/Currently-Learning-161B22?style=flat-square&logo=bookstack&logoColor=58A6FF"/>
 </p>
 
 ---
 
-## `> CURRENTLY_BUILDING`
+### About
+
+I'm a Software Engineering undergraduate passionate about software development, backend engineering and building practical applications.
+
+I enjoy understanding how systems work behind the scenes, designing APIs and continuously improving my engineering skills.
+
+- 🎓 Software Engineering undergraduate
+- ☕ Developing with Java and Spring Boot
+- 🌱 Expanding into JavaScript and TypeScript
+- ☁️ Exploring cloud technologies and IoT
+- 🎯 Working towards becoming a versatile software engineer
+
+---
+
+### Technologies
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts&theme=dark"/>
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,mysql,postgres&theme=dark"/>
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark"/>
+</p>
+
+**Exploring:** MQTT · HiveMQ Cloud · Bun · Supabase
+
+---
+
+### Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 💰 SpendFolio
+**01 · SpendFolio**
 
-**Expense Tracking Application**
+A personal expense tracking application built to manage financial transactions.
 
-A personal finance application with transaction management and category-based filtering.
+`Java` `Spring Boot` `MySQL`
 
-- Java
-- Spring Boot
-- MySQL
-- REST APIs
-
-<a href="https://github.com/OMiKA04/SpendFolio">
-<img src="https://img.shields.io/badge/EXPLORE-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+[View Repository →](https://github.com/OMiKA04/SpendFolio)
 
 </td>
 <td width="50%" valign="top">
 
-### 🐠 Nautix
+**02 · Nautix**
 
-**IoT Aquarium Monitoring System**
+An IoT aquarium monitoring system integrating sensor telemetry, MQTT communication and cloud data storage.
 
-A university project integrating sensor telemetry, MQTT and cloud database storage.
+`TypeScript` `Bun` `MQTT` `Supabase`
 
-- ESP32
-- MQTT / HiveMQ Cloud
-- Bun / TypeScript
-- Supabase
-
-<a href="https://github.com/SenulMapa/Nautix">
-<img src="https://img.shields.io/badge/EXPLORE-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+Repository link to be added.
 
 </td>
 </tr>
 <tr>
 <td colspan="2">
 
-### 🎓 Course Enrolment Management
+**03 · Course Enrolment Management**
 
-**Spring Boot Enterprise Application**
+An enterprise application featuring student enrolment, module capacity management and semester credit limits.
 
-A university coursework project featuring student enrolment, module capacity management and semester credit limits.
+`Java` `Spring Boot` `REST API`
 
-- Java
-- Spring Boot
-- Object-Oriented Design
-- REST API Architecture
-
-<a href="https://github.com/OMiKA04/Course-Enrolment-Management">
-<img src="https://img.shields.io/badge/EXPLORE-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+[View Repository →](https://github.com/OMiKA04/Course-Enrolment-Management)
 
 </td>
 </tr>
@@ -106,42 +101,27 @@ A university coursework project featuring student enrolment, module capacity man
 
 ---
 
-## `> GITHUB_STATS`
+### GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=OMiKA04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080808&title_color=00E5FF&icon_color=9D4EDD&text_color=FFFFFF"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMiKA04&layout=compact&theme=tokyonight&hide_border=true&bg_color=080808&title_color=00E5FF&text_color=FFFFFF"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OMiKA04&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMiKA04&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
 </p>
 
 ---
 
-## `> CONTRIBUTION_ACTIVITY`
+### Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=OMiKA04&bg_color=080808&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true"/>
-</p>
-
-
----
-
-## `> CONTRIBUTION_SNAKE`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/OMiKA04/OMiKA04/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
+  <img src="https://raw.githubusercontent.com/OMiKA04/OMiKA04/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 </p>
 
 ---
 
-## `> CONNECT`
-
 <p align="center">
-  <a href="https://github.com/OMiKA04">
-    <img src="https://img.shields.io/badge/GITHUB-OMiKA04-00E5FF?style=for-the-badge&logo=github&logoColor=black&labelColor=080808"/>
-  </a>
+  <sub>Building • Learning • Improving</sub>
 </p>
 
 <p align="center">
-  <i>BUILD. BREAK. LEARN. REPEAT.</i>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=3" width="100%"/>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:090979,70:7B2FF7,100:00E5FF&height=110&section=footer"/>
