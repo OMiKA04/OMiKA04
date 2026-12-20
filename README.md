@@ -6,7 +6,7 @@
 <h1 align="center">Omika Dulwan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Java+%26+Spring+Boot+Developer;Exploring+Full-Stack+Development;Building+Things+That+Matter" alt="Introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Java+%26+Spring+Boot+Developer;Exploring+Full-Stack+Development;Building+Things+That+Matter" alt="Introduction"/>
 </p>
 
 <p align="center">
