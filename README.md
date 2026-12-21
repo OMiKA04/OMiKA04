@@ -13,6 +13,9 @@
   <a href="https://github.com/OMiKA04">
     <img src="https://img.shields.io/badge/GitHub-OMiKA04-161B22?style=flat-square&logo=github&logoColor=white"/>
   </a>
+  <a href="https://omika04.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-OMiKA04-161B22?style=flat-square&logo=google-chrome&logoColor=58A6FF"/>
+  </a>
   <img src="https://img.shields.io/badge/Focus-FullStack%20Development-161B22?style=flat-square&logo=serverless&logoColor=58A6FF"/>
   <img src="https://img.shields.io/badge/Currently-Learning-161B22?style=flat-square&logo=bookstack&logoColor=58A6FF"/>
 </p>
