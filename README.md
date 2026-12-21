@@ -87,19 +87,6 @@ An IoT aquarium monitoring system integrating sensor telemetry, MQTT communicati
 
 </td>
 </tr>
-<tr>
-<td colspan="2">
-
-**03 · Course Enrolment Management**
-
-An enterprise application featuring student enrolment, module capacity management and semester credit limits.
-
-`Java` `Spring Boot` `REST API`
-
-[View Repository →](https://github.com/OMiKA04/Course-Enrolment-Management)
-
-</td>
-</tr>
 </table>
 
 ---
